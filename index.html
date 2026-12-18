@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Áurea Joyería — Alta joyería artesanal en Bocagrande, Cartagena de Indias. Más de 600 modelos en anillos, collares, aretes, pulseras, relojes, esmeraldas, lingotes y accesorios."
+  />
+  <title>Áurea Joyería | Alta Joyería &amp; Piezas Exclusivas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <!-- Menú de navegación fijo -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Áurea Joyería Inicio">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 2L25 14L14 26L3 14L14 2Z" stroke="#D4AF37" stroke-width="1.5" />
+            <path d="M14 7L20 14L14 21L8 14L14 7Z" fill="#D4AF37" fill-opacity="0.22" stroke="#E8D5B7" stroke-width="1.1" />
+            <circle cx="14" cy="14" r="1.8" fill="#D4AF37" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">ÁUREA</span>
+          <span class="brand-sub">Cartagena · Est. 1998</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link is-active">Inicio</a></li>
+          <li><a href="#colecciones" class="nav-link">Colecciones</a></li>
+          <li><a href="#gemologia" class="nav-link">Gemología</a></li>
+          <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+        <a href="#contacto" class="btn btn-gold-outline btn-sm nav-cta">Cita Privada</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Selector de moneda COP / USD -->
+        <button
+          type="button"
+          class="currency-toggle"
+          id="currency-toggle"
+          aria-label="Cambiar moneda entre Pesos Colombianos y Dólares"
+          title="Cambiar moneda COP / USD"
+        >
+          <span class="curr-pill is-active" data-curr-label="COP">COP</span>
+          <span class="curr-divider">/</span>
+          <span class="curr-pill" data-curr-label="USD">USD</span>
+        </button>
+
+        <!-- Botón de carrito -->
+        <button
+          type="button"
+          class="cart-toggle"
+          id="cart-toggle"
+          aria-label="Abrir bolsa de compras"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+            <path d="M3 6h18"></path>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge is-empty" id="cart-count">0</span>
+        </button>
+
+        <!-- Botón hamburguesa móvil -->
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+  <main>
+    <!-- Hero / Página de inicio -->
+    <section class="hero" id="inicio">
+      <div class="hero-ambient" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow hero-animate" style="--delay: 0ms;">
+            Maison de Alta Joyería · Bocagrande, Cartagena de Indias
+          </p>
+
+          <h1 class="hero-title hero-animate" style="--delay: 110ms;">
+            El arte eterno de la <em>luz y el oro</em>
+          </h1>
+
+          <p class="hero-subtitle hero-animate" style="--delay: 210ms;">
+            Más de 600 diseños entre alta joyería artesanal en oro de 18k, diamantes certificados
+            GIA, esmeraldas colombianas, relojería y piezas de inversión patrimonial.
+          </p>
+
+          <div class="hero-actions hero-animate" style="--delay: 300ms;">
+            <a href="#colecciones" class="btn btn-gold btn-lg">
+              Explorar Colecciones
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#bespoke" class="btn btn-ghost-light btn-lg">Diseño Bespoke</a>
+          </div>
+
+          <div class="hero-trust hero-animate" style="--delay: 390ms;">
+            <div class="trust-item">
+              <strong>Oro 18k / 14k</strong>
+              <span>Certificado de ley</span>
+            </div>
+            <span class="trust-divider" aria-hidden="true"></span>
+            <div class="trust-item">
+              <strong>GIA &amp; Muzo</strong>
+              <span>Gemas autenticadas</span>
+            </div>
+            <span class="trust-divider" aria-hidden="true"></span>
+            <div class="trust-item">
+              <strong>Envío Blindado</strong>
+              <span>Colombia y exterior</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-animate" style="--delay: 180ms;">
+          <div class="hero-frame">
+            <img
+              src="assets/images/hero-jewelry.jpg"
+              alt="Collar y colgante de alta joyería en oro champagne, diamantes y esmeralda colombiana"
+              class="hero-image"
+              width="1280"
+              height="720"
+            />
+            <div class="hero-caption-card">
+              <span class="caption-tag">Colección Solsticio Caribe</span>
+              <p>Oro Champagne 18k &amp; Esmeralda Colombiana Certificada</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banda de Privilegios -->
+    <section class="maison-privileges" aria-label="Privilegios de la Maison">
+      <div class="container privileges-grid">
+        <div class="privilege-item">
+          <span class="privilege-icon" aria-hidden="true">✦</span>
+          <div>
+            <h3>Certificado Gemológico</h3>
+            <p>Autenticidad GIA y trazabilidad de esmeraldas colombianas.</p>
+          </div>
+        </div>
+        <div class="privilege-item">
+          <span class="privilege-icon" aria-hidden="true">✧</span>
+          <div>
+            <h3>Grabado &amp; Talla Sin Costo</h3>
+            <p>Personalización interior y primer ajuste de talla cortesía de la casa.</p>
+          </div>
+        </div>
+        <div class="privilege-item">
+          <span class="privilege-icon" aria-hidden="true">❖</span>
+          <div>
+            <h3>Empaque en Cofre Lacado</h3>
+            <p>Estuche de colección, paño de cuidado y envío asegurado.</p>
+          </div>
+        </div>
+        <div class="privilege-item">
+          <span class="privilege-icon" aria-hidden="true">◈</span>
+          <div>
+            <h3>Mantenimiento Vitalicio</h3>
+            <p>Limpieza ultrasónica y revisión de engastes en Bocagrande.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Colecciones / Catálogo Completo -->
+    <section class="section section-ivory" id="colecciones">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <span class="section-kicker">Colecciones &amp; Catálogo Maestro</span>
+          <h2 class="section-title">Alta joyería para cada estilo y presupuesto</h2>
+          <p class="section-subtitle">
+            Explora nuestras 6 líneas principales y sus subcategorías especializadas: desde anillos
+            de compromiso y cadenas italianas hasta relojería, joyería infantil, lingotes y cuidado.
+          </p>
+        </header>
+
+        <!-- Barra avanzada de filtros -->
+        <div class="catalog-toolbar" data-reveal>
+          <!-- 1. Categorías principales + acción rápida Guía de Tallas y Favoritos -->
+          <div class="toolbar-top-row">
+            <div class="toolbar-block">
+              <span class="toolbar-label">Categoría Principal</span>
+              <div class="catalog-filters" id="category-filters" role="tablist" aria-label="Filtrar por categoría"></div>
+            </div>
+
+            <div class="toolbar-utility-btns">
+              <button type="button" class="utility-btn" id="wishlist-filter-btn" aria-pressed="false">
+                ♡ Favoritos (<span id="wishlist-count">0</span>)
+              </button>
+              <button type="button" class="utility-btn" id="open-compare-btn">
+                ⇄ Comparar (<span id="compare-count">0</span>)
+              </button>
+              <button type="button" class="utility-btn" id="open-size-guide">
+                ⌖ Guía de Tallas
+              </button>
+            </div>
+          </div>
+
+          <!-- 2. Subcategoría + Buscador + Orden -->
+          <div class="toolbar-controls">
+            <div class="subcategory-box">
+              <label for="subcategory-filter" class="sr-only">Subcategoría</label>
+              <select id="subcategory-filter" aria-label="Filtrar por subcategoría">
+                <option value="all">Todas las subcategorías</option>
+              </select>
+            </div>
+
+            <div class="search-box">
+              <input
+                type="search"
+                id="catalog-search"
+                placeholder="Buscar modelo, tejido cubana, esmeralda, oro 18k..."
+                aria-label="Buscar joyas en el catálogo"
+              />
+            </div>
+
+            <div class="sort-box">
+              <label for="catalog-sort" class="sr-only">Ordenar catálogo</label>
+              <select id="catalog-sort" aria-label="Ordenar productos">
+                <option value="featured">Ordenar: Destacados</option>
+                <option value="price-asc">Precio: Menor a mayor</option>
+                <option value="price-desc">Precio: Mayor a menor</option>
+                <option value="name-asc">Nombre: A - Z</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- 3. Línea de presupuesto -->
+          <div class="toolbar-block budget-block">
+            <div class="budget-head">
+              <span class="toolbar-label">Presupuesto</span>
+              <span class="budget-readout" id="budget-readout">Todos los presupuestos</span>
+            </div>
+
+            <div class="budget-pills" id="budget-pills" role="group" aria-label="Filtrar por rango de presupuesto"></div>
+
+            <div class="budget-slider-row">
+              <label for="budget-slider" class="slider-caption">Ajustar tope máximo:</label>
+              <input
+                type="range"
+                id="budget-slider"
+                min="100000"
+                max="15000000"
+                step="100000"
+                value="15000000"
+                aria-label="Presupuesto máximo"
+              />
+              <span class="slider-value" id="budget-slider-value">Sin límite</span>
+              <span class="catalog-counter" id="catalog-counter" aria-live="polite">
+                Mostrando 12 piezas
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grid de productos -->
+        <div class="collections-grid" id="collections-grid"></div>
+
+        <!-- Paginación / Mostrar más -->
+        <div class="catalog-pagination" id="catalog-pagination" hidden>
+          <button type="button" class="btn btn-dark-outline btn-lg" id="load-more-btn">
+            Mostrar más piezas
+          </button>
+        </div>
+
+        <!-- Estado vacío -->
+        <div class="catalog-empty" id="catalog-empty" hidden>
+          <p>No encontramos piezas exactas con esa combinación de filtros.</p>
+          <button type="button" class="btn btn-dark-outline btn-md" id="reset-filters-btn">
+            Restablecer filtros
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección educativa: La Ciencia de Nuestras Gemas y Metales -->
+    <section class="section section-obsidian" id="gemologia">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <span class="section-kicker section-kicker-gold">La Ciencia de Nuestras Gemas</span>
+          <h2 class="section-title section-title-light">Criterios de pureza, talla y procedencia</h2>
+          <p class="section-subtitle section-subtitle-light">
+            Seleccionamos menos del 3% de las gemas inspeccionadas en laboratorio para garantizar
+            brillo óptico, durabilidad y valor patrimonial.
+          </p>
+        </header>
+
+        <div class="gemology-grid">
+          <article class="gem-card" data-reveal style="--reveal-delay: 0ms;">
+            <span class="gem-tag">Diamantes · Estándar GIA</span>
+            <h3>Las 4C de la Excelencia</h3>
+            <p>
+              Trabajamos exclusivamente diamantes naturales con inscripción láser verificable y
+              proporciones ópticas calibradas para un retorno de luz máximo.
+            </p>
+            <div class="four-cs-grid">
+              <div class="c-pill">
+                <strong>Cut · Corte</strong>
+                <span>Excelente / Ideal</span>
+              </div>
+              <div class="c-pill">
+                <strong>Color</strong>
+                <span>Incoloro D – G</span>
+              </div>
+              <div class="c-pill">
+                <strong>Clarity · Pureza</strong>
+                <span>VVS1 – VS2</span>
+              </div>
+              <div class="c-pill">
+                <strong>Carat · Quilates</strong>
+                <span>0.04 ct a 2.50+ ct</span>
+              </div>
+            </div>
+            <ul class="gem-list">
+              <li>Certificación internacional GIA en solitarios</li>
+              <li>Simetría verificada bajo lupa gemológica 10x</li>
+            </ul>
+          </article>
+
+          <article class="gem-card" data-reveal style="--reveal-delay: 90ms;">
+            <span class="gem-tag">Origen Colombia</span>
+            <h3>Esmeraldas de Muzo y Chivor</h3>
+            <p>
+              Evaluamos el tono verde aterciopelado, la saturación cromática y el “jardín” interno
+              característico de las esmeraldas colombianas naturales de extracción responsable.
+            </p>
+            <div class="emerald-origin-list">
+              <div class="origin-swatch-item">
+                <span class="swatch-dot swatch-muzo" aria-hidden="true"></span>
+                <div>
+                  <strong>Muzo (Occidente de Boyacá)</strong>
+                  <span>Verde cálido profundo de saturación aterciopelada</span>
+                </div>
+              </div>
+              <div class="origin-swatch-item">
+                <span class="swatch-dot swatch-chivor" aria-hidden="true"></span>
+                <div>
+                  <strong>Chivor (Oriente de Boyacá)</strong>
+                  <span>Verde cristalino luminoso con sutil matiz azulado</span>
+                </div>
+              </div>
+            </div>
+            <ul class="gem-list">
+              <li>Trazabilidad ética certificada en laboratorio</li>
+              <li>Tallas octogonales, pera, oval y princesa</li>
+            </ul>
+          </article>
+
+          <article class="gem-card" data-reveal style="--reveal-delay: 180ms;">
+            <span class="gem-tag">Aleaciones Certificadas</span>
+            <h3>Oro 18k: Amarillo, Champagne y Blanco</h3>
+            <p>
+              Fundimos nuestras propias aleaciones en ley 750 (75% oro puro) con acabados
+              hipoalergénicos diseñados para conservar su lustre frente al clima marino.
+            </p>
+            <div class="metal-swatches">
+              <div class="metal-swatch-item">
+                <span class="swatch-dot swatch-yellow-gold" aria-hidden="true"></span>
+                <div>
+                  <strong>Oro Amarillo 18k</strong>
+                  <span>Cálido clásico (oro puro + plata fina y cobre)</span>
+                </div>
+              </div>
+              <div class="metal-swatch-item">
+                <span class="swatch-dot swatch-champagne-gold" aria-hidden="true"></span>
+                <div>
+                  <strong>Oro Champagne 18k</strong>
+                  <span>Tono sedoso intermedio exclusivo de la Maison</span>
+                </div>
+              </div>
+              <div class="metal-swatch-item">
+                <span class="swatch-dot swatch-white-gold" aria-hidden="true"></span>
+                <div>
+                  <strong>Oro Blanco 18k &amp; Platino 950</strong>
+                  <span>Aleación con paladio y baño espejo de rodio</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Atelier Bespoke & Testimonios -->
+    <section class="section section-ivory" id="bespoke">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <span class="section-kicker">Atelier Bespoke &amp; Experiencias</span>
+          <h2 class="section-title">Creaciones a medida y testimonios reales</h2>
+          <p class="section-subtitle">
+            Diseñamos contigo piezas irrepetibles desde el primer trazo hasta el cofre lacado.
+          </p>
+        </header>
+
+        <div class="bespoke-steps" data-reveal>
+          <div class="bespoke-step">
+            <span class="step-badge">01</span>
+            <h3>Boceto &amp; Presupuesto</h3>
+            <p>Conversamos en Bocagrande o por videollamada para definir estilo, metal y rango ideal.</p>
+          </div>
+          <div class="bespoke-step">
+            <span class="step-badge">02</span>
+            <h3>Modelado 3D</h3>
+            <p>Visualizas proporciones y medidas milimétricas en render fotorrealista antes de fundir.</p>
+          </div>
+          <div class="bespoke-step">
+            <span class="step-badge">03</span>
+            <h3>Selección de Gemas</h3>
+            <p>Eliges personalmente entre diamantes, esmeraldas, rubíes o zafiros certificados.</p>
+          </div>
+          <div class="bespoke-step">
+            <span class="step-badge">04</span>
+            <h3>Forja &amp; Entrega VIP</h3>
+            <p>Engaste artesanal, grabado gratuito y entrega asegurada en cofre Áurea.</p>
+          </div>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card" data-reveal style="--reveal-delay: 0ms;">
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p>
+              “Elegimos nuestro anillo Solitario Lumière en Bocagrande. El acompañamiento con
+              Alfonso Camargo y la entrega con certificado GIA superaron todas nuestras expectativas.”
+            </p>
+            <footer>— Valentina &amp; Mateo R., Compromiso en Cartagena</footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card" data-reveal style="--reveal-delay: 90ms;">
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p>
+              “Encargué unos aretes con esmeralda de Muzo para nuestro aniversario de 10 años. La
+              calidad del engaste y el envío asegurado a Bogotá fueron impecables.”
+            </p>
+            <footer>— Andrés Felipe G., Aniversario</footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card" data-reveal style="--reveal-delay: 180ms;">
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p>
+              “Compré la esclava de bautizo grabada y un lingote de 1 g para mi ahijada. Excelente
+              asesoría para ajustarme exactamente a mi presupuesto.”
+            </p>
+            <footer>— Carolina M., Clienta en Bocagrande</footer>
+          </blockquote>
+        </div>
+
+        <div class="bespoke-cta-wrap" data-reveal>
+          <button type="button" class="btn btn-gold btn-lg" id="start-bespoke-btn">
+            Iniciar diseño Bespoke en Bocagrande
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Nosotros -->
+    <section class="section section-obsidian" id="nosotros">
+      <div class="container about-grid">
+        <div class="about-editorial" data-reveal>
+          <span class="section-kicker section-kicker-gold">Nuestra Casa</span>
+          <h2 class="section-title section-title-light">
+            Más de dos décadas esculpiendo legado desde el Caribe
+          </h2>
+          <p class="about-lead">
+            Fundada en 1998, <strong>Áurea Joyería</strong> nació como un atelier familiar en
+            Cartagena de Indias dedicado a unir la orfebrería clásica con una estética contemporánea
+            y depurada.
+          </p>
+          <p class="about-copy">
+            Cada gema recorre un riguroso proceso de trazabilidad ética y evaluación gemológica
+            antes de llegar a manos de nuestros maestros engastadores. Desde nuestra boutique en
+            Bocagrande diseñamos joyas atemporales destinadas a celebrar compromisos, aniversarios,
+            bautizos y logros de vida.
+          </p>
+
+          <div class="heritage-pillars">
+            <div class="heritage-item">
+              <span class="heritage-dot" aria-hidden="true"></span>
+              <div>
+                <h4>Autenticidad Certificada</h4>
+                <p>Cada pieza incluye certificado gemológico individual y sello de ley 750 (18k).</p>
+              </div>
+            </div>
+            <div class="heritage-item">
+              <span class="heritage-dot" aria-hidden="true"></span>
+              <div>
+                <h4>Diseño a Medida (Bespoke)</h4>
+                <p>Acompañamiento privado con nuestros maestros joyeros desde el boceto 3D hasta la entrega.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contacto" class="btn btn-gold-outline btn-md">Solicitar cita en Bocagrande</a>
+        </div>
+
+        <div class="about-showcase" data-reveal style="--reveal-delay: 140ms;">
+          <div class="luxury-stats">
+            <div class="stat-box">
+              <span class="stat-value" data-count="28" data-suffix="+">0</span>
+              <span class="stat-desc">Años de maestría orfebre</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value" data-count="100" data-suffix="%">0</span>
+              <span class="stat-desc">Gemas con origen trazable</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value" id="catalog-stat-count" data-count="630" data-suffix="+">0</span>
+              <span class="stat-desc">Modelos en catálogo maestro</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value" data-count="18" data-suffix="k">0</span>
+              <span class="stat-desc">Oro macizo certificado</span>
+            </div>
+          </div>
+
+          <blockquote class="maison-quote">
+            <p>
+              “Una joya verdadera no busca llamar la atención por exceso, sino permanecer en la
+              memoria por su proporción, pureza y luz propia.”
+            </p>
+            <footer>— Alfonso Camargo, Director Creativo de Áurea Joyería</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section class="section section-ivory" id="contacto">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <span class="section-kicker">Atención Privada</span>
+          <h2 class="section-title">Agenda una asesoría personalizada en Bocagrande</h2>
+          <p class="section-subtitle">
+            Ya sea para elegir un anillo de compromiso, encargar una pieza a medida o recibir
+            atención privada en nuestra boutique de Cartagena de Indias, nuestro concierge te
+            atenderá con absoluta discreción.
+          </p>
+        </header>
+
+        <div class="contact-layout">
+          <aside class="boutique-card" data-reveal>
+            <span class="boutique-tag">Boutique &amp; Atelier · Cartagena</span>
+            <h3>Visítanos en Bocagrande</h3>
+            <p class="boutique-intro">
+              Atención presencial con copa de bienvenida, cita privada bajo reserva y envíos
+              blindados asegurados a todo el país.
+            </p>
+
+            <ul class="boutique-list">
+              <li>
+                <span class="boutique-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-label">Dirección</span>
+                  <span class="info-val">Av. San Martín # 8-42, Edificio Bocagrande Plaza, Cartagena de Indias</span>
+                </div>
+              </li>
+
+              <li>
+                <span class="boutique-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-label">Teléfono &amp; WhatsApp Concierge</span>
+                  <span class="info-val">+57 312 575 2149</span>
+                </div>
+              </li>
+
+              <li>
+                <span class="boutique-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-label">Correo de Concierge</span>
+                  <div class="copy-wrap">
+                    <a href="mailto:alfonsoenrique2007@icloud.com" class="info-val">alfonsoenrique2007@icloud.com</a>
+                    <button type="button" class="btn-copy" id="copy-email-btn">Copiar</button>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <span class="boutique-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-label">Horarios de Atención</span>
+                  <span class="info-val">Lunes a Sábado · 10:00 a. m. a 7:30 p. m.</span>
+                  <span class="info-sub">Domingos y festivos · 11:00 a. m. a 5:00 p. m. (Cita previa)</span>
+                </div>
+              </li>
+            </ul>
+          </aside>
+
+          <div class="contact-form-panel" data-reveal style="--reveal-delay: 110ms;">
+            <form id="contact-form" novalidate>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="full-name">Nombre completo <span aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="full-name"
+                    name="fullName"
+                    placeholder="Ej. Sofía Arango"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="field-error" id="error-full-name" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Correo electrónico <span aria-hidden="true">*</span></label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="sofia@correo.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="field-error" id="error-email" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="phone">Teléfono / WhatsApp (opcional)</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="+57 300 000 0000"
+                    autocomplete="tel"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="collection">Colección o servicio de interés <span aria-hidden="true">*</span></label>
+                  <select id="collection" name="collection" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="Anillos y Sortijas">Anillos y Sortijas</option>
+                    <option value="Collares, Cadenas y Dijes">Collares, Cadenas y Dijes</option>
+                    <option value="Aretes y Piercings">Aretes y Piercings</option>
+                    <option value="Pulseras y Conjuntos">Pulseras y Conjuntos</option>
+                    <option value="Relojería y Esmeraldas">Relojería y Esmeraldas</option>
+                    <option value="Caballero, Bebé, Inversión o Cuidado">Caballero, Bebé, Inversión o Cuidado</option>
+                    <option value="Diseño a Medida (Bespoke)">Diseño a Medida (Bespoke)</option>
+                  </select>
+                  <span class="field-error" id="error-collection" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Mensaje o detalles de tu consulta <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Cuéntanos qué pieza te interesa, presupuesto estimado, talla o fecha especial..."
+                  required
+                ></textarea>
+                <div class="textarea-footer">
+                  <span class="field-error" id="error-message" aria-live="polite"></span>
+                  <span class="char-counter" id="char-counter">0 / 450</span>
+                </div>
+              </div>
+
+              <div class="form-group form-check">
+                <label class="checkbox-row">
+                  <input type="checkbox" id="privacy" name="privacy" required />
+                  <span>Acepto que Áurea Joyería me contacte para atender mi solicitud privada.</span>
+                </label>
+                <span class="field-error" id="error-privacy" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-gold btn-lg btn-submit" id="submit-btn">
+                <span class="btn-label">Enviar solicitud privada</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+            </form>
+
+            <div class="form-confirmation" id="form-confirmation" hidden role="status" aria-live="polite">
+              <div class="confirm-emblem" aria-hidden="true">✦</div>
+              <h3>Solicitud recibida con distinción</h3>
+              <p id="confirmation-text"></p>
+              <div class="confirm-code">
+                Referencia de atención: <strong id="reference-code"></strong>
+              </div>
+              <button type="button" class="btn btn-dark-outline btn-md" id="reset-form-btn">
+                Realizar otra consulta
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de vista rápida y personalización de pieza -->
+  <div class="piece-modal" id="piece-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Cerrar detalle">&times;</button>
+
+      <div class="modal-body-grid">
+        <div class="modal-image-wrap">
+          <img id="modal-image" src="" alt="" />
+        </div>
+
+        <div class="modal-info">
+          <span class="modal-kicker" id="modal-category"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+          <p class="modal-price" id="modal-price"></p>
+          <p class="modal-desc" id="modal-desc"></p>
+
+          <div class="modal-options">
+            <div class="modal-field">
+              <label for="modal-metal">Metal / Acabado</label>
+              <select id="modal-metal"></select>
+            </div>
+            <div class="modal-field">
+              <div class="modal-label-row">
+                <label for="modal-size">Talla / Medida</label>
+                <div class="modal-size-tools">
+                  <button type="button" class="inline-link-btn" id="modal-inline-calc-toggle" hidden>
+                    Calculadora rápida
+                  </button>
+                  <button type="button" class="inline-link-btn" id="modal-size-guide-link">
+                    Guía completa
+                  </button>
+                </div>
+              </div>
+              <select id="modal-size"></select>
+
+              <!-- Calculadora rápida integrada para anillos y pulseras -->
+              <div class="inline-size-calc" id="modal-inline-calc" hidden>
+                <div class="inline-calc-tabs" role="tablist" aria-label="Método de medición">
+                  <button type="button" class="calc-tab is-active" data-inline-mode="finger">Contorno dedo (mm)</button>
+                  <button type="button" class="calc-tab" data-inline-mode="diameter">Diámetro anillo (mm)</button>
+                  <button type="button" class="calc-tab" data-inline-mode="wrist">Muñeca pulsera (cm)</button>
+                </div>
+                <div class="inline-calc-row">
+                  <input type="range" id="inline-calc-slider" min="48" max="67" step="0.5" value="54" />
+                  <span class="inline-calc-readout" id="inline-calc-readout">54 mm → Talla 7</span>
+                </div>
+                <button type="button" class="btn-apply-size" id="inline-apply-size-btn">
+                  Aplicar talla recomendada
+                </button>
+              </div>
+            </div>
+            <div class="modal-field">
+              <label for="modal-engraving">Grabado personalizado sin costo (opcional)</label>
+              <input type="text" id="modal-engraving" maxlength="22" placeholder="Ej. A & C · 17.12.26" />
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-gold btn-md" id="modal-add-cart-btn">
+              Añadir a la bolsa
+            </button>
+            <button type="button" class="btn btn-gold-outline btn-md" id="modal-wishlist-btn">
+              ♡ Guardar
+            </button>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-light btn-md" id="modal-whatsapp-btn">
+              Consultar por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Guía Interactiva de Tallas y Medidas -->
+  <div class="piece-modal" id="size-guide-modal" hidden role="dialog" aria-modal="true" aria-labelledby="size-guide-title">
+    <div class="modal-backdrop" id="size-guide-backdrop"></div>
+    <div class="modal-dialog size-guide-dialog">
+      <button type="button" class="modal-close" id="size-guide-close" aria-label="Cerrar guía de tallas">&times;</button>
+      <span class="modal-kicker">Precisión de Atelier</span>
+      <h3 class="modal-title" id="size-guide-title">Guía Interactiva de Tallas y Medidas</h3>
+      <p class="modal-desc">
+        Calcula tu talla exacta midiendo el contorno de tu dedo, el diámetro interno de un anillo que ya tengas o el contorno de tu muñeca para pulseras.
+      </p>
+
+      <div class="size-mode-tabs" role="tablist" aria-label="Tipo de medida">
+        <button type="button" class="size-mode-tab is-active" data-size-mode="finger">Contorno del dedo (mm)</button>
+        <button type="button" class="size-mode-tab" data-size-mode="diameter">Diámetro de anillo (mm)</button>
+        <button type="button" class="size-mode-tab" data-size-mode="wrist">Pulseras (muñeca cm)</button>
+      </div>
+
+      <!-- Modo 1: Contorno del dedo -->
+      <div class="size-calc-box" id="size-panel-finger">
+        <div class="calc-head">
+          <label for="finger-mm-slider">Circunferencia del dedo en milímetros:</label>
+          <strong id="finger-mm-value">54 mm</strong>
+        </div>
+        <input type="range" id="finger-mm-slider" min="48" max="67" step="1" value="54" />
+        <div class="calc-result">
+          <span>Talla recomendada:</span>
+          <strong id="recommended-ring-size">Talla 7 (17.3 mm diámetro)</strong>
+        </div>
+      </div>
+
+      <!-- Modo 2: Diámetro interno de un anillo -->
+      <div class="size-calc-box" id="size-panel-diameter" hidden>
+        <div class="calc-head">
+          <label for="ring-diameter-slider">Diámetro interno de tu anillo (mm):</label>
+          <strong id="ring-diameter-value">17.3 mm</strong>
+        </div>
+        <input type="range" id="ring-diameter-slider" min="15.3" max="21.4" step="0.1" value="17.3" />
+        <div class="ring-visual-wrap">
+          <div class="ring-visual-circle" id="ring-visual-circle">
+            <span id="ring-visual-label">17.3 mm</span>
+          </div>
+          <p class="ring-visual-tip">Mide de borde interno a borde interno sin contar el grosor del metal.</p>
+        </div>
+        <div class="calc-result">
+          <span>Talla recomendada:</span>
+          <strong id="recommended-diameter-size">Talla 7 (54.4 mm contorno)</strong>
+        </div>
+      </div>
+
+      <!-- Modo 3: Pulseras -->
+      <div class="size-calc-box" id="size-panel-wrist" hidden>
+        <div class="calc-head">
+          <label for="wrist-cm-slider">Contorno de tu muñeca (cm):</label>
+          <strong id="wrist-cm-value">16.0 cm</strong>
+        </div>
+        <input type="range" id="wrist-cm-slider" min="12.0" max="21.0" step="0.5" value="16.0" />
+        <div class="wrist-fit-row">
+          <span>Ajuste preferido:</span>
+          <div class="wrist-fit-pills">
+            <button type="button" class="fit-pill" data-wrist-fit="1">Ajustado (+1 cm)</button>
+            <button type="button" class="fit-pill is-active" data-wrist-fit="1.5">Confort (+1.5 cm)</button>
+            <button type="button" class="fit-pill" data-wrist-fit="2">Holgado (+2 cm)</button>
+          </div>
+        </div>
+        <div class="calc-result">
+          <span>Medida recomendada:</span>
+          <strong id="recommended-wrist-size">17.5 cm (Medida estándar dama)</strong>
+        </div>
+      </div>
+
+      <div class="size-guide-actions" id="size-guide-apply-wrap" hidden>
+        <button type="button" class="btn btn-gold btn-md" id="apply-calculated-size-btn">
+          Aplicar esta talla a la pieza seleccionada
+        </button>
+      </div>
+
+      <div class="measure-guides-grid">
+        <div class="measure-card">
+          <h4>Largo de Collares</h4>
+          <ul>
+            <li><strong>35–40 cm:</strong> Choker / Gargantilla</li>
+            <li><strong>42–45 cm:</strong> Princesa (sobre clavícula)</li>
+            <li><strong>50–55 cm:</strong> Matiné (debajo de clavícula)</li>
+            <li><strong>70–80 cm:</strong> Largo tipo Ópera</li>
+          </ul>
+        </div>
+        <div class="measure-card">
+          <h4>Medida de Pulseras</h4>
+          <ul>
+            <li><strong>16 cm:</strong> Muñeca delgada</li>
+            <li><strong>17.5 cm:</strong> Medida estándar dama</li>
+            <li><strong>18.5–20 cm:</strong> Medida estándar caballero</li>
+            <li><strong>12–14 cm:</strong> Bebé / Bautizo</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Comparador de Lista de Deseos / Favoritos -->
+  <div class="piece-modal" id="compare-modal" hidden role="dialog" aria-modal="true" aria-labelledby="compare-title">
+    <div class="modal-backdrop" id="compare-backdrop"></div>
+    <div class="modal-dialog compare-dialog">
+      <button type="button" class="modal-close" id="compare-close" aria-label="Cerrar comparador">&times;</button>
+      <span class="modal-kicker">Lista de Deseos · Comparación Privada</span>
+      <h3 class="modal-title" id="compare-title">Compara tus piezas favoritas</h3>
+      <p class="modal-desc">
+        Evalúa materiales, gemas, tallas disponibles y precios lado a lado antes de añadir a tu bolsa o agendar cita privada en Bocagrande.
+      </p>
+
+      <div class="compare-empty" id="compare-empty" hidden>
+        <p>Aún no has guardado piezas en favoritos (♡). Pulsa el corazón sobre cualquier anillo, collar o joya para compararla aquí.</p>
+      </div>
+
+      <div class="compare-grid" id="compare-grid"></div>
+
+      <div class="compare-footer" id="compare-footer" hidden>
+        <button type="button" class="btn btn-gold btn-md" id="compare-book-btn">
+          Agendar cita con esta selección
+        </button>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-gold-outline btn-md" id="compare-whatsapp-btn">
+          Consultar favoritos por WhatsApp
+        </a>
+        <button type="button" class="btn btn-ghost-light btn-md" id="compare-clear-btn">
+          Limpiar favoritos
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carrito de compras deslizable -->
+  <div class="cart-backdrop" id="cart-backdrop" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Bolsa de compras" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <span class="cart-kicker">Selección Privada</span>
+        <h3>Tu Bolsa Áurea</h3>
+      </div>
+      <button type="button" class="cart-close" id="cart-close" aria-label="Cerrar bolsa">&times;</button>
+    </div>
+
+    <div class="cart-body">
+      <ul class="cart-items-list" id="cart-items-list"></ul>
+
+      <div class="cart-empty" id="cart-empty">
+        <span class="cart-empty-icon" aria-hidden="true">✧</span>
+        <p>Tu bolsa de selección aún está vacía.</p>
+        <a href="#colecciones" class="btn btn-gold-outline btn-sm" id="cart-explore-btn">
+          Explorar colecciones
+        </a>
+      </div>
+
+      <div class="cart-order-success" id="cart-order-success" hidden role="status" aria-live="polite">
+        <span class="confirm-emblem" aria-hidden="true">✦</span>
+        <h4>¡Reserva registrada!</h4>
+        <p id="cart-order-summary"></p>
+        <div class="confirm-code">
+          Código de pedido: <strong id="cart-order-code"></strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart-footer" id="cart-footer" hidden>
+      <div class="cart-perk">Envío blindado asegurado y cofre lacado incluidos</div>
+      <div class="cart-total-row">
+        <span>Subtotal estimado</span>
+        <strong id="cart-subtotal">$0 COP</strong>
+      </div>
+      <button type="button" class="btn btn-gold btn-lg cart-checkout-btn" id="cart-checkout-btn">
+        Reservar selección VIP
+      </button>
+      <a
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-gold-outline btn-md cart-whatsapp-btn"
+        id="cart-whatsapp-btn"
+      >
+        Enviar selección por WhatsApp
+      </a>
+      <button type="button" class="cart-clear-btn" id="cart-clear-btn">
+        Vaciar bolsa
+      </button>
+    </div>
+  </aside>
+
+  <!-- Botón flotante Concierge WhatsApp -->
+  <a
+    href="https://wa.me/573125752149?text=Hola%20%C3%81urea%20Joyer%C3%ADa%20Bocagrande%2C%20quisiera%20recibir%20asesor%C3%ADa%20privada."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    id="whatsapp-float"
+    aria-label="Asesoría privada por WhatsApp"
+  >
+    <span class="wa-dot" aria-hidden="true">✦</span>
+    <span>Concierge WhatsApp</span>
+  </a>
+
+  <!-- Notificación flotante -->
+  <div class="cart-toast" id="cart-toast" role="status" aria-live="polite"></div>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">ÁUREA</span>
+        <p>
+          Alta joyería artesanal en Cartagena de Indias (Bocagrande). Oro de 18k, diamantes GIA y
+          esmeraldas colombianas certificadas.
+        </p>
+      </div>
+      <div class="footer-nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#colecciones">Colecciones</a>
+        <a href="#gemologia">Gemología</a>
+        <a href="#bespoke">Bespoke</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Áurea Joyería · Cartagena de Indias. Todos los derechos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/product-artwork.js" defer></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>
